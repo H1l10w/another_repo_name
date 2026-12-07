@@ -1,0 +1,5 @@
+﻿  main.c
+A:\MalwareProjects\EtwSessionHijacking\EtwSessionHijacking\main.c(23,35): warning C4047: '!=': 'ULONG_PTR' differs in levels of indirection from 'void *'
+A:\MalwareProjects\EtwSessionHijacking\EtwSessionHijacking\main.c(30,15): warning C4047: 'initializing': 'TRACEHANDLE' differs in levels of indirection from 'void *'
+A:\MalwareProjects\EtwSessionHijacking\EtwSessionHijacking\main.c(99,8): warning C4047: 'initializing': 'ULONG' differs in levels of indirection from 'void *'
+  EtwSessionHijacking.vcxproj -> A:\MalwareProjects\EtwSessionHijacking\x64\Debug\EtwSessionHijacking.exe
